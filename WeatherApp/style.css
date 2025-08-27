@@ -1,0 +1,160 @@
+body {
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  text-align: center;
+  background: url(mountain-9631829_1280.jpg);
+  margin: 0%;
+  padding: 0%;
+}
+h1{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    padding: 0%;
+    margin: 0;
+    color: white;
+}
+.container{
+    border: solid #fff 0px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 33%;
+    margin-left: 33.5%;
+    margin-right: 33.5%;
+    height: 500px;
+    background:linear-gradient(to top, rgba(188, 107, 9, 0.555),rgba(65, 65, 155, 0.769));
+    backdrop-filter: blur(15px);
+    border-radius: 20px;
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+}
+#toggleTheme{
+    background-color: rgb(0,0,0,0.15);
+    border-radius: 50%;
+    
+}
+.search{
+    margin: 30px;
+    margin-left: 80px;
+    display: flex;
+    align-items: center;
+    
+}
+#desc{
+    transform: translateY(-45px);
+}
+#temp{
+    display: flex;
+    flex-direction: column;
+    border: solid rgba(0, 0, 255, 0) 2px;
+    width: 150px;
+    transform: translateY(-26px);
+}
+h5{
+    padding: 0;
+    margin: 0;
+    text-align: left;
+    color: rgb(255, 208, 0);
+}
+#humi{
+    text-align: right;
+    margin-left: 180px;
+}
+#windo{
+    text-align: right;
+     margin-left: 180px;
+}
+p{
+   text-align: left;
+   padding: 0%;
+   margin: 0%;
+   border: solid rgba(255, 0, 0, 0) 2px;
+   display: flex;
+   transform: translateY();
+   
+    
+
+}
+#ico{
+    display: flex;
+}
+#icon{
+   
+    border:solid rgba(255, 255, 0, 0) 2px;
+    transform: translateX(-20px);
+    
+
+}
+h4{
+    color: white;
+    font-weight: 600;
+    text-align: left;
+    margin: 0%;
+    padding: 0;
+  
+}
+.deets{
+    display:flex;
+     
+}
+#city{
+    border: solid white 0px;
+    background: #dddddd00;
+    border-radius: 20px;
+    backdrop-filter: blur(20px);
+    width: 350px;
+    font-weight: 500;
+    color: white;
+}
+#city:focus{
+    border: solid rgb(0,0,0,0.15) 1px;
+}
+
+#city::placeholder{
+    width:250px;
+    color: white;
+}
+#searchBtn{
+    position: relative;
+    background-color: rgb(0,0,0,0.0);
+    border-radius: 50%;
+    right:50px;
+    
+
+
+}
+
+
+.app {
+ margin-top: 20px;
+ margin-left: 30px;
+}
+
+input {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+}
+
+button {
+  padding: 10px 15px;
+  margin-left: 5px;
+ 
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#weather {
+  margin-top: 0px;
+  padding: 20px;
+  background: linear-gradient(rgb(0,0,0,0.9),rgba(164, 91, 7, 0.5));
+  border-radius: 10px;
+  display: inline-block;
+  min-width: 200px;
+  width: 350px;
+  height: 360px;
+  color: white;
+}
